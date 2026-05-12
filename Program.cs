@@ -16,11 +16,4 @@ namespace laptrinhwin
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-<<<<<<< HEAD
-            Application.Run(new ThanhToan());
-=======
-            Application.Run(new nhanhvien());
->>>>>>> ab7850fe5df507b7a2a57d21598dc4b4f463cec3
-        }
-    }
-}
+            Application.Run(new FormLogin());

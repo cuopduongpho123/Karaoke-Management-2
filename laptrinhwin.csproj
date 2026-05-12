@@ -104,6 +104,8 @@
     </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    <EmbeddedResource Include="khachhang.resx">
+      <DependentUpon>khachhang.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="nhanhvien.resx">
       <DependentUpon>nhanhvien.cs</DependentUpon>
