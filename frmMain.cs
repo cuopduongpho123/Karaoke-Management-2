@@ -46,5 +46,10 @@ namespace laptrinhwin
         {
 
         }
+
+        private void btDangNhap_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

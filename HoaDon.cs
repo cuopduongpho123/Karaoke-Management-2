@@ -65,5 +65,10 @@ namespace laptrinhwin
             dtDichVu.Rows.Add("Bia Heineken", 5, 25000);
             dtDichVu.Rows.Add("Đĩa trái cây", 1, 150000);
         }
+
+        private void cboMaPhong_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
